@@ -1,0 +1,31 @@
+[
+  {
+ 	"EventTitle" : "Automation Playwright Course",
+ 	"Category" : "Workshop",
+ 	"City" : "Madras",
+ 	"PLace" : "OMR_Navalur",
+ 	"EventDateAndTime" : "2026-12-12T03:00" ,
+ 	"Price" : "200",
+ 	"TotalSeats" : "100",
+ 	"FullName" : "SivaNaveen",
+ 	"Email" : "Siva123@gmail.com",
+ 	"Phone" : "9175107601"
+    },
+	
+	
+    {
+ 	"EventTitle" : "Automation Selenium Course",
+ 	"Category" : "Conference",
+ 	"City" : "Chennai",
+ 	"PLace" : "ECR_Kovalam",
+ 	"EventDateAndTime" : "2026-12-12T03:00" ,
+ 	"Price" : "1000",
+ 	"TotalSeats" : "100",
+ 	"FullName" : "Joseph",
+ 	"Email" : "naveen567@gmail.com",
+ 	"Phone" : "9175100401"
+    }
+
+
+
+]
