@@ -42,7 +42,7 @@ public BookEvent_Page CreateEvent(String EventTitle, String EventCategory,String
 	page.locator(PriceAmount).nth(2).fill(Price);
 	page.locator(Totalseats).nth(3).fill(Seats);
 	page.locator("button[type=submit]").click();
-
+	page.waitForTimeout(5000);
 	assertThat(page.getByText("Event Created")).isVisible();
 	System.out.println("Successfully message Popup Received - Event has been created ");
 	
