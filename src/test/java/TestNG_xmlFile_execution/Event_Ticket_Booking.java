@@ -40,7 +40,7 @@ public class Event_Ticket_Booking {
 		Locator events = page.locator("#event-card");
 		Locator SivaEvent = events.filter(new Locator.FilterOptions().setHasText("Automation Playwright Course"));
 		String BeforeSeatcount  = SivaEvent.getByText("seats").innerText();
-		System.out.println("Available Seats:"+BeforeSeatcount);
+		System.out.println("Seat Booking testcase - Available Seats:"+BeforeSeatcount);
 		
 		int Beforeintegercount = Integer.parseInt(BeforeSeatcount.split(" ")[0]);
 		System.out.println(Beforeintegercount);
@@ -62,11 +62,11 @@ public class Event_Ticket_Booking {
 		ticket.locator("#phone").fill("9856265420");
 		ticket.locator("#confirm-booking").click();
 		assertThat(page.getByText("Booking Confirmed")).isVisible();
-		System.out.println("Ticket booking confirmation message Received");
+		System.out.println("Seat Booking testcase - Ticket booking confirmation message Received");
 		
 		String Bookingid1 =page.locator("//span[@class='booking-ref font-mono font-bold text-indigo-600']").innerText();
 		
-		System.out.println("Booking id:"+Bookingid1);
+		System.out.println("Seat Booking testcase - Booking id:"+Bookingid1);
 
 		//verify booking id in booking section
 		page.getByRole(AriaRole.LINK, new Page.GetByRoleOptions().setName("View My Bookings")).click();

@@ -35,4 +35,4 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn test -DTest=ApplicationLoginTest
+        run: mvn test -DTest=Event_Ticket_Booking
