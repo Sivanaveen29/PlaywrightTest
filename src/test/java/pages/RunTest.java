@@ -2,19 +2,16 @@ package pages;
 
 import java.io.IOException;
 import java.util.HashMap;
-
 import org.testng.annotations.DataProvider;
 import org.testng.annotations.Test;
 
 import com.microsoft.playwright.Locator;
-import com.microsoft.playwright.Page;
-
 import utility.DataProvider_Utility;
 
-public class RunTest {
+public class RunTest extends BaseClass {
+
+String url;
 	
-Page page;
-String url ;
 
 @DataProvider(name = "EventCreateData")
 
@@ -29,7 +26,7 @@ public Object[][] TestData() throws IOException
 
 public void run(HashMap<String,String> data) throws IOException 
 {
-	login_page LP = new login_page(page, url);
+	login_page LP = new login_page(page,url);
 	LP.properties();
 	Dashboard_page DB = LP.loginapp();
 	// next class file name   objectName = currentobject.methodname();
@@ -48,8 +45,6 @@ public void run(HashMap<String,String> data) throws IOException
 	BookingDetails_Page BD = BE.BookEvent(RSEvent);
 	BD.FillDetails(data.get("FullName"),data.get("Email"),data.get("Phone"));
 	BD.VerifyBooking();
-	
-	
 }
 
 }

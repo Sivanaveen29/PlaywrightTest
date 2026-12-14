@@ -3,16 +3,11 @@ package pages;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.util.Properties;
-import com.microsoft.playwright.Browser;
-import com.microsoft.playwright.BrowserContext;
 import com.microsoft.playwright.Page;
-import com.microsoft.playwright.Playwright;
+
 
 public class login_page  {
 	
-	Playwright playwright;
-	Browser browser;
-	BrowserContext browsercontext;
 	Page page;
 	
 	Properties prop;
@@ -38,13 +33,9 @@ public void properties() throws IOException
 }
 
 
-public Dashboard_page loginapp() 
 
-{	
-	playwright = Playwright.create();
-	browser = playwright.chromium().launch();
-	browsercontext = browser.newContext();
-	page = browsercontext.newPage();
+public Dashboard_page loginapp() 
+  {	
 	page.navigate(url);
 	page.locator(UserId).fill("sivanaveen567@gmail.com");
 	page.locator(Pswd).fill("Chennai@29");
@@ -53,6 +44,6 @@ public Dashboard_page loginapp()
 	return new Dashboard_page(page);
 	
 }
-	
+
 
 }

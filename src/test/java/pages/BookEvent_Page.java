@@ -39,7 +39,7 @@ we have to use locator object current method */
 
 public Locator SeatAvailable(Locator RSEvent) 
 {
-  String SeatText =RSEvent.getByText("seats").innerText();
+  String SeatText =RSEvent.getByText("seatsir").innerText();
   System.out.println(SeatText);
   int seatcount = Integer.parseInt(SeatText.split(" ")[0]);
   System.out.println(seatcount);

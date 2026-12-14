@@ -5,7 +5,9 @@
     <classes>
       <class name="pages.RunTest">
         <methods>
+          <include name="Launch"/>
           <include name="run" invocation-numbers="0 1"/>
+          <include name="Screen"/>
         </methods>
       </class> <!-- pages.RunTest -->
     </classes>
