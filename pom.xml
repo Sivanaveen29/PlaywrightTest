@@ -96,7 +96,6 @@
 </dependencies>
 
 
-
  
  <!-- lock down plugins versions to avoid using Maven defaults (may be moved to parent pom) -->
  <build>
@@ -141,9 +140,7 @@
         </plugin>
       </plugins>
   </build>
-<suiteXmlFiles>
-    <suiteXmlFile>testng.xml</suiteXmlFile>
-</suiteXmlFiles>
+  
   <reporting>
     <plugins>
       <plugin>
