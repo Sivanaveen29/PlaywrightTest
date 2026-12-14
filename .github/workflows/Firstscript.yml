@@ -35,4 +35,4 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn clean surefire:test -DTest=Event_Ticket_Booking
+        run: mvn clean test -DTest=Event_Ticket_Booking
