@@ -25,7 +25,7 @@ Page page;
 public void demoTest() 
 {
 	playwright = Playwright.create();
-	browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(true));
+	browser = playwright.chromium().launch();
 	browsercontext = browser.newContext();
 	page = browsercontext.newPage();
 	page.navigate("https://eventhub.rahulshettyacademy.com/");
