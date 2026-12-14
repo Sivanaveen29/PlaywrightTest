@@ -34,8 +34,5 @@ jobs:
       - name: Install Dependencies
         run: mvn clean install -DskipTests
 
-        - name: Maven Clean
-        run: mvn clean 
-
       - name: Run Tests
-        run: mvn test -DTest=Event_Ticket_Booking
+        run: mvn clean surefire:test -DTest=Event_Ticket_Booking
