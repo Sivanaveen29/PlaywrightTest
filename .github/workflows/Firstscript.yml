@@ -35,7 +35,7 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn clean test -DTest=ApplicationLoginTest
+        run: mvn clean test -Dtest=RunTest
 		
 		- name: Upload Screenshots
 		  if: always()
