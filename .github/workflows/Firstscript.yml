@@ -36,3 +36,10 @@ jobs:
 
       - name: Run Tests
         run: mvn clean test -DTest=ApplicationLoginTest
+		
+		- name: Upload Screenshots
+		  if: always()
+		  uses: actions/upload-artifact@v4
+		  with:
+		    name: Screenshots
+		    path: Screenshots/
