@@ -5,7 +5,7 @@
     <classes>
       <class name="pages.RunTest">
         <methods>
-          <include name="run" invocation-numbers="1"/>
+          <include name="run" invocation-numbers="0 1"/>
         </methods>
       </class> <!-- pages.RunTest -->
     </classes>
