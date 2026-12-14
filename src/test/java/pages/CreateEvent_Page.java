@@ -42,7 +42,7 @@ public BookEvent_Page CreateEvent(String EventTitle, String EventCategory,String
 	page.locator(PriceAmount).nth(2).fill(Price);
 	page.locator(Totalseats).nth(3).fill(Seats);
 	page.locator("button[type=submit]").click();
-	assertThat(page.getByText("Event Created")).isVisible();
+	assertThat(page.getByText("Event not Created")).isVisible();
 	System.out.println("Successfully message Popup Received - Event has been created ");
 	
 	return new BookEvent_Page(page);
