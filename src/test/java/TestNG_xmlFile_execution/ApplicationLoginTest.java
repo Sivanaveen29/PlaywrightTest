@@ -31,6 +31,7 @@ public void demoTest()
 	page.locator("#email").fill("Sivanaveen567@gmail.com");
 	page.locator("#password").fill("Chennai@29");
 	page.locator("#login-btn").click();
+	System.out.println("successfully login Application");
 
 }
 

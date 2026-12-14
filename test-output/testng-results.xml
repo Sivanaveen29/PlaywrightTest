@@ -2,20 +2,20 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-14T17:21:36 IST" name="Default suite" finished-at="2026-12-14T17:21:54 IST" duration-ms="18451">
+  <suite started-at="2026-12-14T18:04:32 IST" name="Default suite" finished-at="2026-12-14T18:04:39 IST" duration-ms="6531">
     <groups>
     </groups>
-    <test started-at="2026-12-14T17:21:36 IST" name="Default test" finished-at="2026-12-14T17:21:54 IST" duration-ms="18451">
-      <class name="TestNG_xmlFile_execution.Event_Ticket_Booking">
-        <test-method is-config="true" signature="demoTest()[pri:0, instance:TestNG_xmlFile_execution.Event_Ticket_Booking@7a362b6b]" started-at="2026-12-14T17:21:36 IST" name="demoTest" finished-at="2026-12-14T17:21:42 IST" duration-ms="6049" status="PASS">
+    <test started-at="2026-12-14T18:04:32 IST" name="Default test" finished-at="2026-12-14T18:04:39 IST" duration-ms="6531">
+      <class name="TestNG_xmlFile_execution.ApplicationLoginTest">
+        <test-method is-config="true" signature="demoTest()[pri:0, instance:TestNG_xmlFile_execution.ApplicationLoginTest@7a362b6b]" started-at="2026-12-14T18:04:32 IST" name="demoTest" finished-at="2026-12-14T18:04:38 IST" duration-ms="5977" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- demoTest -->
-        <test-method signature="BookingTickets()[pri:0, instance:TestNG_xmlFile_execution.Event_Ticket_Booking@7a362b6b]" started-at="2026-12-14T17:21:42 IST" name="BookingTickets" finished-at="2026-12-14T17:21:54 IST" duration-ms="12274" status="PASS">
+        <test-method signature="eventTest()[pri:0, instance:TestNG_xmlFile_execution.ApplicationLoginTest@7a362b6b]" started-at="2026-12-14T18:04:38 IST" name="eventTest" finished-at="2026-12-14T18:04:39 IST" duration-ms="434" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- BookingTickets -->
-      </class> <!-- TestNG_xmlFile_execution.Event_Ticket_Booking -->
+        </test-method> <!-- eventTest -->
+      </class> <!-- TestNG_xmlFile_execution.ApplicationLoginTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
