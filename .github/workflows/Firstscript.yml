@@ -35,11 +35,11 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn test -Dtest=RunTest
+        run: mvn test 
+      - name: Upload Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Screenshots
+          path: Screenshots/
 
-	  - name: Upload Screenshots
-		  if: always()
-		  uses: actions/upload-artifact@v4
-		  with:
-		    name: Screenshots
-		    path: Screenshots/
