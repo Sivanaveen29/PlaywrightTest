@@ -43,7 +43,7 @@ public Dashboard_page loginapp()
 
 {	
 	playwright = Playwright.create();
-	browser = playwright.chromium().launch(new LaunchOptions().setHeadless(false));
+	browser = playwright.chromium().launch();
 	browsercontext = browser.newContext();
 	page = browsercontext.newPage();
 	page.navigate(url);
