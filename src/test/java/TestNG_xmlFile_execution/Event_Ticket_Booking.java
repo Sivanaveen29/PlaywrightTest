@@ -4,7 +4,6 @@ import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
-import com.microsoft.playwright.BrowserType;
 import com.microsoft.playwright.Locator;
 import com.microsoft.playwright.Locator.GetByRoleOptions;
 import com.microsoft.playwright.Page;
@@ -23,7 +22,7 @@ public class Event_Ticket_Booking {
 	public void demoTest() {
 
 		playwright = Playwright.create();
-		browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+		browser = playwright.chromium().launch();
 		browsercontext = browser.newContext();
 		page = browsercontext.newPage();
 		page.navigate("https://eventhub.rahulshettyacademy.com/");

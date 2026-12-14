@@ -5,7 +5,6 @@ import java.io.IOException;
 import java.util.Properties;
 import com.microsoft.playwright.Browser;
 import com.microsoft.playwright.BrowserContext;
-import com.microsoft.playwright.BrowserType;
 import com.microsoft.playwright.Page;
 import com.microsoft.playwright.Playwright;
 
@@ -43,7 +42,7 @@ public Dashboard_page loginapp()
 
 {	
 	playwright = Playwright.create();
-	browser = playwright.chromium().launch(new BrowserType.LaunchOptions().setHeadless(false));
+	browser = playwright.chromium().launch();
 	browsercontext = browser.newContext();
 	page = browsercontext.newPage();
 	page.navigate(url);
