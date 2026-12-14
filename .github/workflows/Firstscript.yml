@@ -35,4 +35,4 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn test -DApplicationLoginTest
+        run: mvn test -DTest=ApplicationLoginTest
