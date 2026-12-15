@@ -9,6 +9,9 @@ on:
 
   workflow_dispatch:
 
+  schedule:
+    - cron: '30 13 * * *'
+
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -35,16 +38,14 @@ jobs:
         run: mvn clean install -DskipTests
 
       - name: Run Tests
-        run: mvn test 
-		
-	  - name: Upload Automation Artifacts
-		  if: always()
-		  uses: actions/upload-artifact@v4
-		  with:
-		    name: AutomationArtifacts
-		    path: |
-		      Screenshots/
-		      TraceViewerFiles/
-		      TestVideos/
-		      allure-results/
-
+        run: mvn test	
+      - name: Upload Automation Artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+         name: AutomationArtifacts
+         path: |
+          Screenshots/
+          TraceViewerFiles/
+          TestVideos/
+          allure-results/
