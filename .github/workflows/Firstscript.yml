@@ -36,10 +36,15 @@ jobs:
 
       - name: Run Tests
         run: mvn test 
-      - name: Upload Screenshots
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: Screenshots
-          path: Screenshots/
+		
+	  - name: Upload Automation Artifacts
+		  if: always()
+		  uses: actions/upload-artifact@v4
+		  with:
+		    name: AutomationArtifacts
+		    path: |
+		      Screenshots/
+		      TraceViewerFiles/
+		      TestVideos/
+		      allure-results/
 
