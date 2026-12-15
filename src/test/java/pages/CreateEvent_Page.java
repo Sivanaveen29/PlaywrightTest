@@ -13,7 +13,7 @@ Page page ;
 private static final String TitleName ="#event-title-input";
 private static final String Categoryoption = "#category" ;
 private static final String City = "#city" ;
-private static final String VanueName = "##venue";
+private static final String VanueName = "#venue";
 private static final String DateandTime = "//div[@class='flex flex-col gap-1 ']//input";
 private static final String PriceAmount = "//div[@class='flex flex-col gap-1 ']//input";
 private static final String Totalseats = "//div[@class='flex flex-col gap-1 ']//input";
@@ -42,7 +42,7 @@ public BookEvent_Page CreateEvent(String EventTitle, String EventCategory,String
 	page.locator(PriceAmount).nth(2).fill(Price);
 	page.locator(Totalseats).nth(3).fill(Seats);
 	page.locator("button[type=submit]").click();
-	assertThat(page.getByText("Event not Created")).isVisible();
+	assertThat(page.getByText("Event Created")).isVisible();
 	System.out.println("Successfully message Popup Received - Event has been created ");
 	
 	return new BookEvent_Page(page);

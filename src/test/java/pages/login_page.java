@@ -27,7 +27,7 @@ public login_page(Page page , String URL)
 public void properties() throws IOException
 {
 	prop = new Properties();
-	file = new FileInputStream("./Files/PropertiesConfiguration.properties");
+	file = new FileInputStream("./Properties files/PropertiesConfiguration.properties");
 	prop.load(file);
 	url = prop.getProperty("RahulEvents");
 }

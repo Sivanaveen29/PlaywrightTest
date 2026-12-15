@@ -33,7 +33,7 @@ public class Event_Ticket_Booking {
 		
 		//screen recorder
 		browsercontext = browser.newContext(new NewContextOptions()
-				.setRecordVideoSize(1920, 1080).setRecordVideoDir(Path.of("./ScreenRecoreded")));
+				.setRecordVideoSize(1920, 1080).setRecordVideoDir(Path.of("./TestVideos")));
 		//Trace viewer start
 		browsercontext.tracing().start(new Tracing.StartOptions()
 				.setScreenshots(true)
@@ -104,7 +104,7 @@ public class Event_Ticket_Booking {
 
 public void trceviewer(ITestResult result) {
 		browsercontext.tracing().stop(new Tracing.StopOptions()
-				.setPath(Path.of("./TraceViewerFiles" +result.getMethod().getMethodName() +".zip")));
+				.setPath(Path.of("./TraceViewerFiles/" +result.getMethod().getMethodName() +".zip")));
 		
 }	
 		

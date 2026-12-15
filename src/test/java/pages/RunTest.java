@@ -18,7 +18,7 @@ String url;
 public Object[][] TestData() throws IOException
 	{
 	
-		return DataProvider_Utility.SetupData("./mvn-Json/EventCreate.json");
+		return DataProvider_Utility.SetupData("./Test data - Json File/EventCreate.json");
 		
 	}
 	
